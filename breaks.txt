@@ -15,6 +15,6 @@
 7, T_Stitch
 7, konachi-
 6, CrustyBuckle
+3, w1ntr_
 1, AnonymousDueler
-1, w1ntr_
 1, なき00_Naki
