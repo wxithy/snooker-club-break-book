@@ -7,6 +7,7 @@
 13, Techonor
 9, TheLoneCone
 9, «つん»
+8, AnonymousDueler
 8, SIGMX
 8, Tοast
 8, konachi-
@@ -18,5 +19,4 @@
 7, T_Stitch
 6, CrustyBuckle
 5, w1ntr_
-3, AnonymousDueler
 1, なき00_Naki
