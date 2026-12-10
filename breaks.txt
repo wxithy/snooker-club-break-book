@@ -4,9 +4,9 @@
 24, Embrro
 16, -DezXX_
 16, Tamara
+14, AnonymousDueler
 14, neeeto
 13, Techonor
-9, AnonymousDueler
 9, TheLoneCone
 9, «つん»
 8, SIGMX
@@ -22,4 +22,5 @@
 6, CrustyBuckle
 5, w1ntr_
 4, Silviu1
+1, Ren_BMX
 1, なき00_Naki
