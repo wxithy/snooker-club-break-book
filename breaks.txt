@@ -17,6 +17,7 @@
 8, SIGMX
 8, Tοast
 8, Whizia
+8, Wynvie
 8, konachi-
 8, あぢゃむ
 8, なお~nao
@@ -25,8 +26,8 @@
 7, Gotama_
 7, T_Stitch
 6, CrustyBuckle
+5, ValkyrieF1
 5, levieastwood2012 a6a3
 5, w1ntr_
 4, Silviu1
-1, Wynvie
 1, なき00_Naki
