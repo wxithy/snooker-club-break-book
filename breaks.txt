@@ -11,6 +11,7 @@
 13, L'ox
 13, Techonor
 11, Wynvie
+11, zombielegamer
 9, TheLoneCone
 9, ValkyrieF1
 9, gLeN 11
@@ -31,5 +32,4 @@
 5, levieastwood2012 a6a3
 5, w1ntr_
 4, Silviu1
-3, zombielegamer
 1, なき00_Naki
