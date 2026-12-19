@@ -12,6 +12,7 @@
 13, Techonor
 11, Wynvie
 11, zombielegamer
+9, Aëryel
 9, CH1PPER
 9, TheLoneCone
 9, ValkyrieF1
@@ -25,13 +26,12 @@
 8, なお~nao
 8, ﮴toys
 7, 5haken
-7, Aëryel
 7, Gotama_
 7, T_Stitch
 6, CrustyBuckle
+5, Mortyxv
 5, levieastwood2012 a6a3
 5, w1ntr_
 4, Silviu1
-1, Mortyxv
 1, Tom_Aaron12
 1, なき00_Naki
